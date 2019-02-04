@@ -44,7 +44,7 @@ http://{ラズパイのIPアドレス}:1880
 
 * 以下のようにモジュールが表示されるはずです。
 
-<img src="./https://github.com/the6th/Unipad/wiki/images/s/tut-node-red3.png" width="800" />
+<img src="./https://github.com/the6th/Unipad/wiki/images/tut-node-red3.png" width="800" />
 
 ### 3.Deployを押してコードを反映してください。
 
@@ -62,12 +62,12 @@ http://{ラズパイのIPアドレス}:1880
 
 * Unipadにダイアログ画面が表示されます。
 
-<img src="./https://github.com/the6th/Unipad/wiki/images/s/tut-node-red2.jpg" width="300" />
+<img src="https://github.com/the6th/Unipad/wiki/images/tut-node-red2.jpg" width="300" />
 
 ### 6. [show message]を選択するとUnipadのタッチエリアに「dialog was clicked」と表示されます。
 
 
-<img src="./https://github.com/the6th/Unipad/wiki/images/s/tut-node-red1.png" width="300" />
+<img src="https://github.com/the6th/Unipad/wiki/images/tut-node-red1.png" width="300" />
 
 # 解説
 
