@@ -10,7 +10,7 @@
 * [受信メッセージ仕様](messages_receive)
 * [送信メッセージ仕様](messages_send)
 * [メッセージシーケンス](messages_sequence)
-urlschema
+* [URL Schema](urlschema)
 
 ## Unipadチュートリアル
 
