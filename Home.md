@@ -13,4 +13,4 @@
 
 ## Unipadチュートリアル
 
-* [Aruduinoとの連携](tutorial_arduino)
+* [Aruduinoとの連携](tutorial-arduino)
